@@ -1,0 +1,15 @@
+.git
+.gitignore
+**/*.pem
+**/.env
+**/.env.*
+**/*.log
+**/logs/
+backups/
+evidence/
+scripts/
+README.md
+*.pem
+.env
+*.log
+logs/
