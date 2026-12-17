@@ -1,0 +1,6 @@
+*.pem
+.env
+.env.*
+*.log
+backups/
+*.tar.gz
